@@ -1,3 +1,3 @@
 function print() {
-    console.log("Hello wor");
+    console.log("Hello world 2");
 }
